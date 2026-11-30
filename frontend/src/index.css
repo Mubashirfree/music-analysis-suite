@@ -265,6 +265,24 @@ input[type="range"]:hover::-moz-range-thumb, input[type="range"]:focus-visible::
 .dropzone p { margin: 0; }
 .file-name { font-weight: 700; overflow-wrap: anywhere; }
 .upload-actions { display: flex; flex-wrap: wrap; align-items: center; gap: 12px; margin-top: 16px; }
+.upload-picker-buttons { display: flex; flex-wrap: wrap; justify-content: center; gap: 10px; }
+.queue-header { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 12px; }
+.queue-progress { margin-top: 12px; }
+.queue-list { margin: 14px 0 0; padding: 0; list-style: none; max-height: 360px; overflow-y: auto; }
+.queue-item {
+  display: flex; align-items: center; justify-content: space-between; gap: 12px;
+  padding: 10px 0; border-bottom: 1px solid var(--border);
+}
+.queue-item:last-child { border-bottom: 0; }
+.queue-item-main { display: flex; flex-direction: column; min-width: 0; }
+.queue-name { font-weight: 600; overflow-wrap: anywhere; }
+.queue-item.uploading .queue-name { color: var(--accent); }
+.queue-item.error .queue-name { color: var(--error); }
+.queue-item-actions { display: flex; flex: none; align-items: center; gap: 12px; }
+.queue-action {
+  background: none; border: 0; padding: 4px 0; color: var(--text-2); font-size: 0.85rem; font-weight: 600;
+}
+.queue-action:hover { color: var(--text); text-decoration: underline; }
 .spinner {
   width: 20px; height: 20px; border: 3px solid rgba(255, 255, 255, 0.3); border-top-color: var(--accent);
   border-radius: 50%; animation: spin 0.8s linear infinite;
