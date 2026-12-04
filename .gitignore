@@ -10,7 +10,6 @@ data/raw/*
 data/processed/*
 data/features/*
 !data/**/.gitkeep
-models/*.pt
 models/*.pth
 *.faiss
 *.db
@@ -24,4 +23,3 @@ dist/
 # Phase 2 runtime files (not source code)
 data/uploads/
 data/catalogue.db
-models/similarity/
